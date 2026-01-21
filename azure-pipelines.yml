@@ -7,7 +7,7 @@ pool:
 steps:
 - task: Docker@2
   inputs:
-    containerRegistry: 'DockerHub'
+    containerRegistry: 'dockerhub-connection'
     repository: 'ferozuddin/devops-web'
     command: 'buildAndPush'
     Dockerfile: 'Dockerfile'
